@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Волшебный мир React! ✨</title>
+    <style>
+        /* --- Общие Стили для Нашего Сайта --- */
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.7;
+            background-color: #f0f8ff; /* Небесно-голубой фон */
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* --- Контейнер для Всего Содержимого --- */
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        /* --- Шапка с Навигацией --- */
+        header {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 20px 30px;
+            border-radius: 15px;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2em;
+            margin: 0 15px;
+            padding: 8px 12px;
+            border-radius: 8px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* --- Секции Нашей Лекции --- */
+        .section {
+            padding: 30px;
+            margin-bottom: 25px;
+            border-left: 5px solid #667eea;
+            background-color: #f9f9ff;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .section:target {
+            animation: highlight 1.5s ease;
+        }
+
+        @keyframes highlight {
+            from { background-color: #e0e7ff; }
+            to { background-color: #f9f9ff; }
+        }
+
+        .section h2 {
+            font-size: 2.2em;
+            color: #764ba2;
+            margin-top: 0;
+        }
+
+        .section img {
+            max-width: 100%;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        /* --- Выделение Важных Моментов --- */
+        .highlight-box {
+            background-color: #fffbe6; /* Солнечно-желтый фон */
+            border: 2px dashed #f6b93b;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+
+        .highlight-box h3 {
+            margin-top: 0;
+            color: #d35400;
+        }
+        
+        .highlight-box ul {
+            padding-left: 20px;
+            list-style: '✅ ';
+        }
+        
+        /* --- Секция с Вопросами --- */
+        .quiz-section {
+            background-color: #e6fff2;
+            border-left-color: #2ecc71;
+        }
+
+        .quiz-section h2 {
+            color: #27ae60;
+        }
+
+        .question {
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+
+        /* --- Подвал Сайта --- */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- ШАПКА И УДОБНАЯ НАВИГАЦИЯ -->
+        <header>
+            <h1>Волшебный мир React! ✨</h1>
+            <nav>
+                <a href="#part1">🧱 Что это?</a>
+                <a href="#part2">🧠 Как работает?</a>
+                <a href="#part3">🚀 Зачем нужен?</a>
+                <a href="#part4">🎨 Кто ещё?</a>
+                <a href="#quiz">🤔 Проверь себя!</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- ЧАСТЬ 1: ЧТО ТАКОЕ REACT? -->
+            <section id="part1" class="section">
+                <h2>🧱 Часть 1: React — это конструктор для сайтов!</h2>
+                <p>Привет, юный кодер! Представь, что ты строишь замок из LEGO. Вместо того чтобы вырезать каждую стену и окошко из одного большого куска пластмассы, ты используешь готовые кубики, верно? React — это такой же набор готовых кубиков для создания сайтов!</p>
+                <p>Каждая кнопочка, меню или картинка на сайте — это отдельный "кубик", который в мире программистов называется <strong>компонент</strong>. Ты можешь создать компонент один раз, а потом использовать его сколько угодно раз в разных местах!</p>
+                
+                
+                <div class="highlight-box">
+                    <h3>💡 Самое главное:</h3>
+                    <ul>
+                        <li>React — это библиотека-конструктор для создания интерфейсов.</li>
+                        <li>Сайты в React собираются из маленьких независимых "кубиков" — <strong>компонентов</strong>.</li>
+                        <li>Один компонент (например, красивая кнопка) можно использовать много раз!</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- ЧАСТЬ 2: КАК ОН РАБОТАЕТ? -->
+            <section id="part2" class="section">
+                <h2>🧠 Часть 2: Компоненты и их "настроение"</h2>
+                <p>У каждого нашего "кубика"-компонента есть своя память и даже "настроение". В React это называется <strong>состояние (state)</strong>. Состояние — это то, что компонент помнит о себе.</p>
+                <p>Например, у кнопочки-сердечка есть состояние "нажата" или "не нажата". Когда ты нажимаешь на нее, её состояние меняется, и React тут же это замечает! Он "реагирует" и меняет внешний вид сердечка — оно становится красным. Волшебство!</p>
+
+                <div class="highlight-box">
+                    <h3>💡 Самое главное:</h3>
+                    <ul>
+                        <li><strong>Состояние (state)</strong> — это память компонента, которая хранит информацию (например, включен ли переключатель).</li>
+                        <li>Когда состояние меняется, React автоматически обновляет внешний вид компонента.</li>
+                        <li>Именно за эту "реакцию" на изменения React и получил своё название!</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <!-- ЧАСТЬ 3: ЗАЧЕМ НУЖЕН REACT? -->
+            <section id="part3" class="section">
+                <h2>🚀 Часть 3: Почему React такой быстрый?</h2>
+                <p>Представь, что тебе нужно поменять цвет одного кубика в огромном замке LEGO. Неужели ты будешь перестраивать весь замок заново? Конечно нет! Ты просто заменишь один кубик.</p>
+                <p>Старые сайты часто "перестраивали" всю страницу целиком даже при малейшем изменении. Это очень медленно! А React — умный. У него есть волшебный "черновик" страницы (он называется **Virtual DOM**). Когда что-то меняется, React сначала быстро находит отличия в черновике, а потом аккуратно меняет только нужный "кубик" на настоящей странице. Поэтому сайты на React работают так быстро!</p>
+                
+                <div class="highlight-box">
+                    <h3>💡 Самое главное:</h3>
+                    <ul>
+                        <li>React очень быстрый благодаря технологии **Virtual DOM** (виртуальный дом).</li>
+                        <li>Он не перерисовывает всю страницу, а обновляет только те части, которые изменились.</li>
+                        <li>Это как заменить один кубик в LEGO, а не перестраивать весь замок.</li>
+                    </ul>
+                </div>
+            </section>
+            
+            <!-- ЧАСТЬ 4: АНАЛОГИ REACT -->
+            <section id="part4" class="section">
+                <h2>🎨 Часть 4: Другие супергерои веб-разработки</h2>
+                <p>React — очень популярный супергерой, но у него есть и друзья-конкуренты, у каждого из которых свои суперсилы!</p>
+                <ul>
+                    <li><strong>Angular</strong> — это как огромный робот-трансформер. Очень мощный, со множеством встроенных инструментов, но и управлять им сложнее.</li>
+                    <li><strong>Vue.js</strong> — дружелюбный и гибкий герой. Его очень любят новички за простоту и понятность.</li>
+                    <li><strong>Svelte</strong> — это волшебник, который исчезает! Он превращает свой код в чистый JavaScript, делая сайты невероятно маленькими и быстрыми.</li>
+                </ul>
+                
+            </section>
+
+            <!-- КОНТРОЛЬНЫЕ ВОПРОСЫ -->
+            <section id="quiz" class="section quiz-section">
+                <h2>🤔 Проверь себя! Контрольные вопросы</h2>
+                <div class="question">
+                    <p>1. Что такое "компонент" в React, если сравнить его с конструктором LEGO?</p>
+                </div>
+                <div class="question">
+                    <p>2. Что такое "состояние" (state) и что происходит, когда оно меняется?</p>
+                </div>
+                <div class="question">
+                    <p>3. Почему сайты на React работают очень быстро? Какая волшебная технология ему в этом помогает?</p>
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Лекция "Введение в React"</p>
+        </footer>
+    </div>
+
+</body>
+</html>
